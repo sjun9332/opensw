@@ -1,0 +1,4 @@
+Thu Dec  3 15:03:01 KST 2026
+변경 전: -rw-r--r--
+chmod 500 private.sh
+-r-x------ 1 master master 29 Dec  3 15:02 private.sh
